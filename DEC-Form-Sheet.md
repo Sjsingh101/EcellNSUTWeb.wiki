@@ -1,1 +1,1 @@
-[Sheet Link](https://script.google.com/macros/s/AKfycbzIx2Dpt2IKvOWigh8RyLIF-92KftVMEzrbFfHeDA/exec)
+[Sheet Link](https://docs.google.com/spreadsheets/d/1xj9SGL94nPwRNeMy5y0N6OCyA9jU35FjcAvqHilL63w/edit?usp=sharing)
